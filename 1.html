@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khulesh & Shweta Wedding</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:Poppins, sans-serif;
+background:linear-gradient(#f7faf7,#edf3ed);
+color:#2f3e2f;
+text-align:center;
+overflow-x:hidden
+}
+
+/* ===== Floating Floral Particles ===== */
+.particles{
+position:fixed;
+inset:0;
+pointer-events:none;
+z-index:-1;
+}
+
+.petal{
+position:absolute;
+width:12px;
+height:12px;
+background:#8aa78a;
+border-radius:50%;
+opacity:.4;
+animation:fall linear infinite
+}
+
+@keyframes fall{
+0%{transform:translateY(-50px)}
+100%{transform:translateY(110vh)}
+}
+
+/* ===== Envelope Opening ===== */
+#opening{
+position:fixed;
+inset:0;
+background:#eef4ee;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+z-index:10
+}
+
+.envelope{
+width:320px;
+height:200px;
+background:#dfe7df;
+border-radius:8px;
+position:relative;
+box-shadow:0 15px 40px rgba(0,0,0,.2)
+}
+
+.envelope:before{
+content:"";
+position:absolute;
+top:-100px;
+left:0;
+border-left:160px solid transparent;
+border-right:160px solid transparent;
+border-bottom:100px solid #cfd8cf
+}
+
+#openBtn{
+margin-top:40px;
+padding:14px 36px;
+background:#4c6b4c;
+border:none;
+color:white;
+border-radius:40px;
+font-size:16px;
+cursor:pointer
+}
+
+/* ===== Hero ===== */
+.hero{
+padding:70px 20px
+}
+
+.hero h1{
+font-family:'Great Vibes';
+font-size:52px;
+margin:5px
+}
+
+.hero h2{
+font-family:'Playfair Display';
+margin:5px
+}
+
+.couple{
+font-size:70px;
+animation:bounce 3s infinite
+}
+
+@keyframes floatimg{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+
+@keyframes bounce{
+0%,100%{transform:translateY(0)}
+50%{transform:translateY(-12px)}
+}
+
+.date{
+margin-top:10px;
+font-weight:500
+}
+
+/* ===== Countdown ===== */
+.countdown{
+font-size:30px;
+font-weight:600;
+margin-top:10px
+}
+
+.section{
+padding:60px 20px
+}
+
+.btn{
+background:#4c6b4c;
+color:white;
+padding:12px 30px;
+border-radius:40px;
+text-decoration:none;
+display:inline-block;
+margin-top:10px
+}
+
+.btn.secondary{
+background:#6d8f6d
+}
+
+/* ===== Timeline ===== */
+.timeline{
+max-width:800px;
+margin:auto;
+text-align:left
+}
+
+.timeline-item{
+padding:20px;
+border-left:3px solid #8aa78a;
+margin-left:20px;
+margin-bottom:20px
+}
+
+.timeline-item h3{margin:0}
+
+/* ===== Gallery ===== */
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:14px;
+padding:20px
+}
+
+.gallery img{
+width:100%;
+border-radius:14px;
+transition:.4s
+}
+
+.gallery img:hover{
+transform:scale(1.08)
+}
+
+/* ===== Family ===== */
+.family{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+padding:20px
+}
+
+.card{
+background:white;
+padding:24px;
+border-radius:16px;
+box-shadow:0 8px 25px rgba(0,0,0,.08)
+}
+
+/* ===== Maps ===== */
+iframe{
+width:100%;
+max-width:650px;
+height:320px;
+border:0;
+border-radius:14px;
+margin-top:10px
+}
+
+/* ===== Footer ===== */
+footer{
+padding:40px;
+font-size:14px;
+opacity:.7
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="particles" id="particles"></div>
+
+<div id="opening">
+<div class="envelope"></div>
+<h2>You Are Invited</h2>
+<button id="openBtn">Open Invitation</button>
+</div>
+
+<audio id="music" loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<section class="hero">
+<div class="couple">👰🤵</div>
+<h1>Khulesh</h1>
+<h2>&</h2>
+<h1>Shweta</h1>
+<p class="date">20 April 2026 • Mul</p>
+
+<div style="margin-top:30px;display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:center">
+
+<img src="groom.jpg" alt="Groom" style="width:240px;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,.2);animation:floatimg 6s ease-in-out infinite">
+
+<img src="bride.jpg" alt="Bride" style="width:240px;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,.2);animation:floatimg 6s ease-in-out infinite">
+
+
+</div>
+
+</section>
+
+<section class="section">
+<h2>Wedding Countdown</h2>
+<div id="countdown" class="countdown"></div>
+</section>
+
+<section class="section">
+<h2>Ceremony</h2>
+<p>Monday • 20 April 2026</p>
+<p>12 PM onwards</p>
+<p>Bhagyarekha Hall, Nagpur Road, Mul</p>
+<a class="btn secondary" href="https://maps.google.com/?q=Bhagyarekha Hall Mul" target="_blank">Open Navigation</a>
+<iframe src="https://www.google.com/maps?q=Bhagyarekha+Hall+Mul&output=embed"></iframe>
+</section>
+
+<section class="section">
+<h2>Reception</h2>
+<p>Tuesday • 21 April 2026</p>
+<p>7 PM onwards</p>
+<p>Shri Sant Tukaram Maharaj Hall, Ballarpur</p>
+<a class="btn secondary" href="https://maps.google.com/?q=Sant Tukaram Maharaj Hall Ballarpur" target="_blank">Open Navigation</a>
+<iframe src="https://www.google.com/maps?q=Sant+Tukaram+Maharaj+Hall+Ballarpur&output=embed"></iframe>
+</section>
+
+<section class="section">
+<h2>Wedding Day Timeline</h2>
+<div class="timeline">
+<div class="timeline-item">
+<h3>Arrival & Welcome</h3>
+<p>Guests arrive and welcome ceremony</p>
+</div>
+
+<div class="timeline-item">
+<h3>Wedding Rituals</h3>
+<p>Traditional ceremony begins</p>
+</div>
+
+<div class="timeline-item">
+<h3>Lunch</h3>
+<p>Lunch served for all guests</p>
+</div>
+</div>
+</section>
+
+<section class="section">
+<h2>RSVP</h2>
+<a class="btn" href="https://wa.me/919999999999?text=I will attend your wedding">Confirm on WhatsApp</a>
+</section>
+
+<section class="section">
+<h2>Add To Google Calendar</h2>
+<a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Khulesh+%26+Shweta+Wedding&dates=20260420T063000Z/20260420T120000Z&details=Wedding+Ceremony&location=Bhagyarekha+Hall+Mul">Add Event</a>
+</section>
+
+<section class="section">
+<h2>Our Families</h2>
+<div class="family">
+<div class="card">
+<h3>Meshram Family</h3>
+<p>With blessings and love</p>
+</div>
+
+<div class="card">
+<h3>Telang Family</h3>
+<p>Warmly inviting you</p>
+</div>
+</div>
+</section>
+
+<section class="section">
+<h2>Pre‑Wedding Moments</h2>
+
+<div class="gallery">
+<img src="bride.jpg">
+<img src="groom.jpg">
+<img src="photo1.jpg">
+<img src="photo2.jpg">
+<img src="photo3.jpg">
+<img src="photo4.jpg">
+</div>
+
+</section>
+
+<section class="section">
+<h2>Animated Couple Illustration</h2>
+<p style="max-width:600px;margin:auto">For a magical feel, you can also add a Ghibli‑style illustration of the couple while keeping the real photos above. Replace the image below if you generate one later.</p>
+
+<div style="margin-top:20px">
+<img src="ghibli-couple.png" style="width:260px;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,.2)">
+</div>
+
+</section>
+
+<footer>
+With love • Meshram & Telang Family
+</footer>
+
+<script>
+
+/* ===== Countdown ===== */
+const weddingDate=new Date("April 20, 2026 12:00:00").getTime();
+
+setInterval(()=>{
+
+const now=new Date().getTime();
+const diff=weddingDate-now;
+
+const d=Math.floor(diff/(1000*60*60*24));
+const h=Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+const m=Math.floor((diff%(1000*60*60))/(1000*60));
+const s=Math.floor((diff%(1000*60))/1000);
+
+if(diff>0){
+
+document.getElementById("countdown").innerHTML=
+ d+" days "+h+" hrs "+m+" min "+s+" sec";
+
+}
+
+},1000);
+
+/* ===== Envelope Open ===== */
+const btn=document.getElementById("openBtn");
+
+btn.onclick=()=>{
+
+document.getElementById("opening").style.display="none";
+
+document.getElementById("music").play();
+
+}
+
+/* ===== Floating Petals ===== */
+const container=document.getElementById("particles");
+
+for(let i=0;i<25;i++){
+
+const p=document.createElement("div");
+
+p.className="petal";
+
+p.style.left=Math.random()*100+"vw";
+
+p.style.animationDuration=(8+Math.random()*10)+"s";
+
+p.style.opacity=Math.random();
+
+container.appendChild(p);
+
+}
+
+</script>
+
+</body>
+</html>

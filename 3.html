@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khulesh & Shweta Wedding</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cinzel:wght@400;600&family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<body>
+
+<!-- Background Music -->
+<audio id="bg-music" autoplay loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<style>
+
+body{
+margin:0;
+font-family:Poppins,sans-serif;
+background:linear-gradient(rgba(255,255,255,.92),rgba(255,255,255,.95)),url("https://www.transparenttextures.com/patterns/white-marble.png");
+background-size:cover;
+color:#333;
+text-align:center;
+overflow-x:hidden
+}
+
+/* Falling petals */
+.petal{
+position:fixed;
+width:12px;
+height:16px;
+background:#c4122f;
+border-radius:60% 40% 60% 40%;
+opacity:.8;
+animation:fall linear infinite;
+z-index:-1
+}
+
+@keyframes fall{
+0%{transform:translateY(-10vh) rotate(0deg)}
+100%{transform:translateY(110vh) rotate(360deg)}
+}
+
+.hero{
+padding:120px 20px 60px
+}
+
+.hero h1{
+font-family:'Great Vibes';
+font-size:80px;
+margin:0;
+color:#9b0d20
+}
+
+.hero h2{
+font-family:'Cinzel';
+margin:10px 0;
+font-size:32px
+}
+
+.date{
+font-size:28px;
+font-weight:700;
+margin-top:20px;
+color:#9b0d20
+}
+
+.section{
+padding:70px 20px
+}
+
+.couple-section{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:50px;
+max-width:900px;
+margin:auto
+}
+
+.card{
+background:white;
+padding:35px;
+border-radius:20px;
+box-shadow:0 18px 40px rgba(0,0,0,.12);
+transition:.4s
+}
+
+.card:hover{
+transform:translateY(-6px)
+}
+
+.card img{
+width:220px;
+border-radius:20px;
+margin-bottom:12px;
+box-shadow:0 12px 28px rgba(0,0,0,.18)
+}
+
+.card h3{
+font-family:'Playfair Display';
+font-size:28px;
+margin:8px 0
+}
+
+.buddha{
+margin:60px auto;
+width:140px;
+opacity:.9
+}
+
+.wedding-photo{
+width:280px;
+border-radius:20px;
+box-shadow:0 14px 35px rgba(0,0,0,.2);
+margin-top:20px
+}
+
+.event-details{
+font-size:20px;
+margin-top:10px
+}
+
+.event-details strong{
+font-size:24px;
+font-weight:700;
+color:#9b0d20
+}
+
+iframe{
+width:100%;
+max-width:420px;
+height:200px;
+border:0;
+border-radius:14px;
+margin-top:12px
+}
+
+.btn{
+background:#b71c2b;
+color:white;
+padding:12px 32px;
+border-radius:30px;
+text-decoration:none;
+display:inline-block;
+margin-top:14px;
+font-weight:500
+}
+
+footer{
+padding:50px 20px;
+font-family:'Cinzel';
+font-size:26px;
+letter-spacing:1px;
+color:#9b0d20
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+<h1>Khulesh</h1>
+<h2>&</h2>
+<h1>Shweta</h1>
+<p class="date"><strong>Wedding • 20 April 2026</strong></p>
+</section>
+
+<section class="section">
+
+<div class="couple-section">
+
+<div class="card">
+<img src="groom.jpg" alt="Groom">
+<h3>Khulesh Meshram</h3>
+<p>Son of Smt. Pratibha  & Shri. Bhaiyyalal Meshram</p>
+<p>Ballarpur</p>
+</div>
+
+<div class="card">
+<img src="bride.jpg" alt="Bride">
+<h3>Shweta Telang</h3>
+<p>Daughter of Shmt. Vanita & Shri Vinod Telang </p>
+<p>Mul</p>
+</div>
+
+</div>
+
+
+</section>
+
+<section class="section">
+<h2 style="font-family:'Cinzel';font-size:34px">Wedding Ceremony</h2>
+
+<img class="wedding-photo" src="couple.jpg" alt="Couple Photo">
+
+<div class="event-details">
+<p><strong>Date:</strong> <strong>Monday • 20 April 2026</strong></p>
+<p><strong>Time:</strong> <strong>12 PM onwards</strong></p>
+<p><strong>Venue:</strong> <strong>Bhagyarekha Hall, Nagpur Road, Mul</strong></p>
+</div>
+
+<a class="btn" href="https://maps.google.com/?q=Bhagyarekha Hall Mul" target="_blank">Open Navigation</a>
+
+<br>
+
+<iframe src="https://www.google.com/maps?q=Bhagyarekha+Hall+Mul&output=embed"></iframe>
+
+</section>
+
+<section class="section">
+<h2 style="font-family:'Cinzel';font-size:34px">Reception</h2>
+
+<div class="event-details">
+<p><strong>Date:</strong> <strong>Tuesday • 21 April 2026</strong></p>
+<p><strong>Time:</strong> <strong>7 PM onwards</strong></p>
+<p><strong>Venue:</strong> <strong>Shri Sant Tukaram Maharaj Hall, Ballarpur</strong></p>
+</div>
+
+<a class="btn" href="https://maps.google.com/?q=Sant Tukaram Maharaj Hall Ballarpur" target="_blank">Open Navigation</a>
+
+<br>
+
+<iframe src="https://www.google.com/maps?q=Sant+Tukaram+Maharaj+Hall+Ballarpur&output=embed"></iframe>
+
+</section>
+
+<footer>
+Welcome With Love — Meshram Family
+</footer>
+
+<script>
+
+for(let i=0;i<35;i++){
+
+const p=document.createElement("div");
+
+p.className="petal";
+
+p.style.left=Math.random()*100+"vw";
+
+p.style.animationDuration=(8+Math.random()*12)+"s";
+
+p.style.opacity=Math.random();
+
+p.style.top="-20px";
+
+document.body.appendChild(p);
+
+}
+
+</script>
+
+</body>
+</html>

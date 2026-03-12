@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Wedding Invitation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Playfair Display',serif;
+background:url("https://i.imgur.com/L4Xq2qY.jpg");
+background-size:cover;
+background-attachment:fixed;
+color:#333;
+text-align:center;
+overflow-x:hidden;
+}
+
+.section{
+padding:80px 20px;
+}
+
+.title{
+font-size:60px;
+font-family:'Pinyon Script',cursive;
+color:#8b0000;
+}
+
+.date{
+font-size:30px;
+font-weight:bold;
+margin-top:10px;
+}
+
+.subtitle{
+font-size:22px;
+margin-bottom:40px;
+}
+
+.couple-photo img{
+width:300px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.profiles{
+display:flex;
+justify-content:center;
+gap:80px;
+flex-wrap:wrap;
+margin-top:60px;
+}
+
+.profile{
+width:250px;
+}
+
+.profile img{
+width:200px;
+height:200px;
+border-radius:50%;
+object-fit:cover;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.profile h2{
+margin-top:15px;
+color:#8b0000;
+}
+
+.buddha img{
+width:150px;
+margin-top:40px;
+opacity:0.9;
+}
+
+.venue-box{
+background:white;
+max-width:600px;
+margin:auto;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.map-btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 25px;
+background:#8b0000;
+color:white;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+}
+
+.family{
+font-size:30px;
+margin-top:80px;
+color:#8b0000;
+font-weight:bold;
+}
+
+/* Falling petals */
+
+.petal{
+position:fixed;
+top:-50px;
+width:15px;
+height:15px;
+background:red;
+border-radius:50%;
+opacity:0.7;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+to{
+transform:translateY(120vh) rotate(360deg);
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Background Music -->
+<audio autoplay loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+for(let i=0;i<25;i++){
+let petal=document.createElement("div");
+petal.className="petal";
+petal.style.left=Math.random()*100+"vw";
+petal.style.animationDuration=(5+Math.random()*5)+"s";
+document.body.appendChild(petal);
+}
+</script>
+
+<!-- TOP SECTION -->
+
+<div class="section">
+
+<div class="title">
+Shashank ❤️ Bride Name
+</div>
+
+<div class="date">
+Wedding Ceremony<br>
+25 December 2026
+</div>
+
+<div class="subtitle">
+Together with their families invite you to celebrate their wedding
+</div>
+
+<div class="couple-photo">
+<img src="couple.jpg">
+</div>
+
+</div>
+
+<!-- GROOM / BRIDE SECTION -->
+
+<div class="section">
+
+<div class="profiles">
+
+<div class="profile">
+<img src="groom.jpg">
+<h2>Shashank Meshram</h2>
+<p>Son of Meshram Family</p>
+</div>
+
+<div class="profile">
+<img src="bride.jpg">
+<h2>Bride Name</h2>
+<p>Daughter of Bride Family</p>
+</div>
+
+</div>
+
+<div class="buddha">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Buddha_statue.jpg/320px-Buddha_statue.jpg">
+</div>
+
+</div>
+
+<!-- WEDDING VENUE -->
+
+<div class="section">
+
+<div class="venue-box">
+
+<h2>Wedding Venue</h2>
+
+<p>
+ABC Wedding Hall<br>
+Pune, Maharashtra
+</p>
+
+<a class="map-btn" 
+href="https://maps.google.com" 
+target="_blank">
+Navigate
+</a>
+
+</div>
+
+</div>
+
+<!-- RECEPTION -->
+
+<div class="section">
+
+<div class="venue-box">
+
+<h2>Reception</h2>
+
+<p>
+26 December 2026<br>
+7:00 PM<br>
+XYZ Banquet Hall
+</p>
+
+<a class="map-btn"
+href="https://maps.google.com"
+target="_blank">
+Navigate
+</a>
+
+</div>
+
+</div>
+
+<!-- FAMILY -->
+
+<div class="section">
+
+<div class="family">
+Warm Welcome<br>
+Meshram Family
+</div>
+
+</div>
+
+</body>
+</html>

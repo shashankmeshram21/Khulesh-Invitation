@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khulesh & Shweta Wedding</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Poppins, sans-serif;background:#f7f7f7;color:#333;text-align:center}
+
+#opening{position:fixed;inset:0;background:#1e3d2f;color:white;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:10}
+#opening h1{font-family:'Playfair Display';font-size:42px}
+#enterBtn{padding:12px 28px;border:none;background:white;color:#1e3d2f;font-size:16px;border-radius:30px;cursor:pointer}
+
+.hero img{width:100%;max-width:500px;border-radius:10px;margin-top:20px}
+
+.section{padding:40px 20px}
+
+.countdown{font-size:26px;font-weight:500;margin-top:10px}
+
+.rsvp-btn{display:inline-block;margin-top:20px;background:#25D366;color:white;padding:12px 26px;border-radius:30px;text-decoration:none;font-weight:500}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;padding:20px}
+.gallery img{width:100%;border-radius:10px}
+
+iframe{width:100%;max-width:600px;height:300px;border:0;border-radius:12px}
+
+.music{display:none}
+</style>
+</head>
+<body>
+
+<div id="opening">
+<h1>Khulesh ❤️ Shweta</h1>
+<p>We're Getting Married</p>
+<button id="enterBtn">Enter Invitation</button>
+</div>
+
+<audio id="music" class="music" loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="section hero">
+<img src="invitation.jpg" alt="Wedding Invitation">
+</div>
+
+<div class="section">
+<h2>Wedding Countdown</h2>
+<div id="countdown" class="countdown"></div>
+</div>
+
+<div class="section">
+<h2>RSVP</h2>
+<a class="rsvp-btn" href="https://wa.me/919999999999?text=I%20will%20attend%20your%20wedding" target="_blank">RSVP on WhatsApp</a>
+</div>
+
+<div class="section">
+<h2>Wedding Location</h2>
+<iframe src="https://www.google.com/maps?q=Bhagyarekha+Hall+Mul&output=embed"></iframe>
+</div>
+
+<div class="section">
+<h2>Photo Gallery</h2>
+<div class="gallery">
+<img src="photo1.jpg">
+<img src="photo2.jpg">
+<img src="photo3.jpg">
+<img src="photo4.jpg">
+</div>
+</div>
+
+<script>
+
+const weddingDate = new Date("April 20, 2026 12:00:00").getTime();
+
+setInterval(()=>{
+ const now = new Date().getTime();
+ const diff = weddingDate - now;
+
+ const d = Math.floor(diff/(1000*60*60*24));
+ const h = Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+ const m = Math.floor((diff%(1000*60*60))/(1000*60));
+ const s = Math.floor((diff%(1000*60))/1000);
+
+ document.getElementById("countdown").innerHTML = `${d}d ${h}h ${m}m ${s}s`;
+},1000);
+
+const btn=document.getElementById('enterBtn');
+btn.onclick=()=>{
+ document.getElementById('opening').style.display='none';
+ document.getElementById('music').play();
+}
+
+</script>
+
+</body>
+</html>
